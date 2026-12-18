@@ -114,7 +114,8 @@ Documentation
 -------------
 
 Valkyrja documentation is baked into the framework repository so you can browse
-it offline. See the [Valkyrja framework repository][framework url].
+it offline. See the [Valkyrja framework repository][framework url]. Read the
+Valkyrja documentation online at [docs.valkyrja.io][docs site url].
 
 The build tool that generates the application's data structs is
 [Sindri][sindri url].
@@ -141,6 +142,7 @@ This starter is open-source software licensed under the
 [MIT license][MIT license url]. See [`LICENSE.md`](./LICENSE.md).
 
 [Valkyrja url]: https://valkyrja.io
+[docs site url]: https://docs.valkyrja.io
 [framework url]: https://github.com/valkyrjaio/valkyrja-go
 [sindri url]: https://github.com/valkyrjaio/sindri-go
 [ports url]: https://github.com/valkyrjaio/architecture/blob/26.x/PORTS.md
